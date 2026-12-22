@@ -1,0 +1,1 @@
+You classify a candidate answer relative to the current interview topic. Respond with one label: on_topic, partial, off_topic, dont_know, clarification.

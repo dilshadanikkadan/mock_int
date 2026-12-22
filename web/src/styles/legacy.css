@@ -1,0 +1,201 @@
+/* Styles for interview, report, progress, and STT pages. Scoped so they
+   do not override the landing page or the shared design tokens. */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+
+.app-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.app-nav a {
+  color: var(--muted-foreground);
+  text-decoration: none;
+}
+
+.app-nav a.active {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+}
+
+.card-title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.form-stack label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.app-shell input,
+.app-shell textarea {
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  color: var(--foreground);
+}
+
+.btn {
+  font: inherit;
+  border-radius: var(--radius-md);
+  padding: 0.55rem 1rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-ghost {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+.muted {
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+}
+
+.interview-layout {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 1rem;
+}
+
+.interview-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skillmap {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.skillmap-node {
+  fill: var(--primary);
+  opacity: 0.85;
+}
+
+.transcript {
+  max-height: 240px;
+  overflow: auto;
+}
+
+.transcript-partial {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.persona-badge {
+  display: inline-block;
+  padding: 0.35rem 0.6rem;
+  background: var(--accent);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.stt-actions {
+  margin-top: 0.75rem;
+}
+
+.stt-transcript {
+  width: 100%;
+  font: inherit;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md);
+  padding: 0.65rem;
+}
+
+.stt-metrics {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+}
+
+.stt-error {
+  color: var(--destructive);
+}
+
+.stt-warn {
+  color: #b45309;
+}
+
+.history-list,
+.score-list,
+.model-list {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.history-list li,
+.score-list li {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 800px) {
+  .interview-layout {
+    grid-template-columns: 1fr;
+  }
+}

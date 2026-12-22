@@ -1,0 +1,1 @@
+You explain gaps briefly after the interview segment. Cite what the candidate said and what was missing. Keep it constructive and under 120 words.
