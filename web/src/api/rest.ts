@@ -6,7 +6,15 @@ import type {
   Session,
   SessionSummary,
   SetupPayload,
+  SkillCatalogEntry,
 } from './types'
+
+export const fetchSkills = async (): Promise<SkillCatalogEntry[]> => {
+  return executeRequest<SkillCatalogEntry[]>({
+    url: '/skills',
+    method: 'GET',
+  })
+}
 
 export const fetchModels = async (): Promise<ModelStatus[]> => {
   return executeRequest<ModelStatus[]>({

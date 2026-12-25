@@ -1,0 +1,166 @@
+{
+  "topics": [
+    {
+      "name": "Concurrency",
+      "weight": 5,
+      "subtopics": [
+        {
+          "name": "Async IO",
+          "keywords": ["async", "await", "asyncio"],
+          "key_points": [
+            {
+              "text": "Explains event loop and coroutines",
+              "all_of": [["event loop"], ["coroutine"]],
+              "reject_if": []
+            },
+            {
+              "text": "Avoids blocking calls inside async code",
+              "all_of": [["blocking"], ["async"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Threading and processes",
+          "keywords": ["thread", "process", "GIL"],
+          "key_points": [
+            {
+              "text": "Describes the GIL impact on threads",
+              "all_of": [["GIL"], ["thread"]],
+              "reject_if": []
+            },
+            {
+              "text": "Chooses multiprocessing for CPU bound work",
+              "all_of": [["multiprocessing"], ["CPU"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses queues for inter process communication",
+              "all_of": [["queue"], ["process"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Decorators and metaprogramming",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Decorators",
+          "keywords": ["decorator", "wrapper", "functools"],
+          "key_points": [
+            {
+              "text": "Implements decorators preserving function metadata",
+              "all_of": [["wraps"], ["decorator"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses decorators for cross cutting concerns",
+              "all_of": [["logging"], ["decorator"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Descriptors",
+          "keywords": ["descriptor", "property", "__get__"],
+          "key_points": [
+            {
+              "text": "Explains how descriptors power properties",
+              "all_of": [["descriptor"], ["property"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses properties instead of getter setters",
+              "all_of": [["property"], ["encapsulation"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Pytest",
+          "keywords": ["pytest", "fixture", "assert"],
+          "key_points": [
+            {
+              "text": "Writes isolated tests with fixtures",
+              "all_of": [["fixture"], ["pytest"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses parametrized tests for edge cases",
+              "all_of": [["parametrize"], ["edge"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Mocking",
+          "keywords": ["mock", "patch", "stub"],
+          "key_points": [
+            {
+              "text": "Mocks external IO in unit tests",
+              "all_of": [["mock"], ["external"]],
+              "reject_if": []
+            },
+            {
+              "text": "Avoids over mocking internal implementation",
+              "all_of": [["over-mock"], ["behavior"]],
+              "reject_if": []
+            },
+            {
+              "text": "Verifies interactions only when contracts matter",
+              "all_of": [["verify"], ["interaction"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "weight": 3,
+      "subtopics": [
+        {
+          "name": "Profiling",
+          "keywords": ["profile", "cProfile", "benchmark"],
+          "key_points": [
+            {
+              "text": "Profiles before optimizing hot paths",
+              "all_of": [["profile"], ["measure"]],
+              "reject_if": []
+            },
+            {
+              "text": "Interprets profiler output for bottlenecks",
+              "all_of": [["bottleneck"], ["cProfile"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Data oriented patterns",
+          "keywords": ["slots", "__slots__", "memory"],
+          "key_points": [
+            {
+              "text": "Uses slots to reduce instance memory",
+              "all_of": [["__slots__"], ["memory"]],
+              "reject_if": []
+            },
+            {
+              "text": "Picks built ins and vectorized libs when needed",
+              "all_of": [["numpy"], ["vectorize"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

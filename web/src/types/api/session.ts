@@ -7,6 +7,14 @@ export const SessionStatus = {
 export type SessionStatus =
   (typeof SessionStatus)[keyof typeof SessionStatus]
 
+export const InterviewType = {
+  Skill: 'skill',
+  Job: 'job',
+} as const
+
+export type InterviewType =
+  (typeof InterviewType)[keyof typeof InterviewType]
+
 export type SessionSummary = {
   id: string
   role: string
@@ -14,11 +22,21 @@ export type SessionSummary = {
   status: SessionStatus
 }
 
-export type SetupPayload = {
+export type Session = SessionSummary & {
+  id: string
   role: string
-  jobDescription: string
+  interviewType: InterviewType
+  createdAt: string
+  status: SessionStatus
+  skillId?: string | null
+  level?: string | null
+  durationMinutes?: number | null
+  reusedExisting?: boolean
 }
 
-export type Session = SessionSummary & {
-  jobDescription: string
+export type SetupPayload = {
+  interviewType: InterviewType
+  skillId?: string
+  level?: string
+  durationMinutes?: number
 }

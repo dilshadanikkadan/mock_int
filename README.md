@@ -20,6 +20,11 @@ make dev
 API: `http://localhost:8000` · OpenAPI: `/docs`  
 REST is under `/api/*` (matches `web` Vite proxy). WebSocket: `/ws`.
 
+### Skills & sessions
+
+- `GET /api/skills` — list skills and levels from `src/mockint/content/skills/`.
+- `POST /api/sessions` — `{ interviewType: "skill", skillId, level, durationMinutes }` loads the tree into **RAM**. Returns **201** on create, **200** when reusing an existing `setup` session with the same interview type, skill, and level (`reusedExisting: true`). Job interviews return **501** before any reuse logic.
+
 ## Frontend (dev)
 
 ```bash

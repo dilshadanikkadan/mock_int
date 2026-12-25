@@ -6,26 +6,23 @@ export const LANDING_COPY = {
   brandProduct: 'AI Interview',
   headingLead: 'Start an',
   headingAccent: 'AI Interview',
-  subtitle:
-    'Turn a job description or skill into a realistic interview in seconds.',
-  jobDescriptionLabel: 'Job Description',
-  jobDescriptionPlaceholder: 'Paste the job description here...',
+  subtitle: 'Pick a skill and level to start a curriculum-based mock interview.',
   skillLabel: 'Skill',
-  skillPlaceholder: 'e.g. React, System Design, SQL',
   useSample: 'Use a sample',
   interviewLevel: 'Interview Level',
   startInterview: 'Start Interview',
   startingInterview: 'Starting interview…',
+  jobInterviewComingSoon: 'Job interviews are not available yet.',
 } as const
 
 export const INTERVIEW_MODE_OPTIONS = [
   {
-    value: InterviewMode.JobDescription,
-    label: 'Job Description',
+    value: InterviewMode.SkillInterview,
+    label: 'Skill interview',
   },
   {
-    value: InterviewMode.SkillBased,
-    label: 'Skill Based',
+    value: InterviewMode.JobInterview,
+    label: 'Job interview',
   },
 ] as const
 
@@ -47,28 +44,6 @@ export const INTERVIEW_LEVEL_OPTIONS = [
   },
 ] as const
 
-export const SAMPLE_JOB_DESCRIPTION = `Senior Frontend Engineer
+export const DEFAULT_INTERVIEW_DURATION_MINUTES = 30
 
-We are looking for a Senior Frontend Engineer to design and ship polished product experiences.
-
-Responsibilities:
-- Build accessible, high-performance React interfaces
-- Partner with design and backend teams on API contracts
-- Improve frontend architecture, testing, and developer experience
-
-Requirements:
-- 5+ years building production web applications
-- Strong TypeScript, React, and CSS fundamentals
-- Experience with component systems and design tokens
-- Clear communication and ownership of delivery`
-
-export const SAMPLE_SKILL = 'React'
-
-export const SUGGESTED_SKILLS = [
-  'React',
-  'TypeScript',
-  'System Design',
-  'Python',
-  'SQL',
-  'Node.js',
-] as const
+export const DEFAULT_SKILL_ID = 'python'

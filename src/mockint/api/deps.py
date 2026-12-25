@@ -4,7 +4,7 @@ from mockint.adapters.ollama_llm import OllamaLLM
 from mockint.adapters.sqlite_store import SQLiteSessionStore
 from mockint.config import settings
 from mockint.services.interview_loop import InterviewLoop
-from mockint.services.planner import PlannerService
+from mockint.services.session_service import SessionService
 
 
 @lru_cache
@@ -19,11 +19,10 @@ def get_llm() -> OllamaLLM:
 
 
 @lru_cache
-def get_planner() -> PlannerService:
-    return PlannerService()
+def get_interview_loops() -> dict[str, InterviewLoop]:
+    return {}
 
 
 @lru_cache
-def get_interview_loops() -> dict[str, InterviewLoop]:
-    """In-memory loops keyed by session id; lost on restart until loops are persisted."""
-    return {}
+def get_session_service() -> SessionService:
+    return SessionService(get_store(), get_interview_loops())

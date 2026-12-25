@@ -1,3 +1,3 @@
-from .interview_loop import InterviewLoop, InterviewPhase
+from .interview_loop import InterviewLoop
 
-__all__ = ["InterviewLoop", "InterviewPhase"]
+__all__ = ["InterviewLoop"]

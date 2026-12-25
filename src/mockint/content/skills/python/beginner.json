@@ -1,0 +1,166 @@
+{
+  "topics": [
+    {
+      "name": "Variables and types",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Assignments",
+          "keywords": ["variable", "assign", "type"],
+          "key_points": [
+            {
+              "text": "Explains dynamic typing in Python",
+              "all_of": [["dynamic"], ["typing"]],
+              "reject_if": []
+            },
+            {
+              "text": "Names variables with clear readable style",
+              "all_of": [["snake_case"], ["readable"]],
+              "reject_if": ["camelCase only"]
+            }
+          ]
+        },
+        {
+          "name": "Built-in types",
+          "keywords": ["int", "str", "list", "dict"],
+          "key_points": [
+            {
+              "text": "Compares mutable and immutable types",
+              "all_of": [["mutable"], ["immutable"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses type hints on function signatures",
+              "all_of": [["type hint"]],
+              "reject_if": []
+            },
+            {
+              "text": "Checks types before operating on values",
+              "all_of": [["isinstance"], ["type"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Control flow",
+      "weight": 5,
+      "subtopics": [
+        {
+          "name": "Conditionals",
+          "keywords": ["if", "elif", "else"],
+          "key_points": [
+            {
+              "text": "Uses truthiness instead of explicit booleans",
+              "all_of": [["truthy"], ["falsy"]],
+              "reject_if": []
+            },
+            {
+              "text": "Avoids deeply nested if statements",
+              "all_of": [["early return"], ["guard"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Loops",
+          "keywords": ["for", "while", "range"],
+          "key_points": [
+            {
+              "text": "Iterates collections with for loops",
+              "all_of": [["for loop"], ["iterate"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses enumerate when index is needed",
+              "all_of": [["enumerate"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Functions",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Arguments",
+          "keywords": ["args", "kwargs", "default"],
+          "key_points": [
+            {
+              "text": "Explains positional and keyword arguments",
+              "all_of": [["positional"], ["keyword"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses default argument values safely",
+              "all_of": [["default"], ["mutable"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Scope",
+          "keywords": ["scope", "local", "global"],
+          "key_points": [
+            {
+              "text": "Distinguishes local from global scope",
+              "all_of": [["local"], ["global"]],
+              "reject_if": []
+            },
+            {
+              "text": "Avoids unintended variable shadowing",
+              "all_of": [["shadowing"], ["scope"]],
+              "reject_if": []
+            },
+            {
+              "text": "Returns values instead of mutating globals",
+              "all_of": [["return"], ["global"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data structures",
+      "weight": 3,
+      "subtopics": [
+        {
+          "name": "Lists and dicts",
+          "keywords": ["list", "dict", "comprehension"],
+          "key_points": [
+            {
+              "text": "Chooses list versus dict for lookups",
+              "all_of": [["list"], ["dict"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses list comprehensions for simple transforms",
+              "all_of": [["comprehension"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Sets and tuples",
+          "keywords": ["set", "tuple", "hashable"],
+          "key_points": [
+            {
+              "text": "Uses sets for uniqueness checks",
+              "all_of": [["set"], ["unique"]],
+              "reject_if": []
+            },
+            {
+              "text": "Uses tuples for fixed small records",
+              "all_of": [["tuple"], ["immutable"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

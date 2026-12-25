@@ -1,0 +1,166 @@
+{
+  "topics": [
+    {
+      "name": "OOP basics",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Classes",
+          "keywords": ["class", "instance", "self"],
+          "key_points": [
+            {
+              "text": "Defines classes with init and methods",
+              "all_of": [["__init__"], ["method"]],
+              "reject_if": []
+            },
+            {
+              "text": "Explains instance versus class attributes",
+              "all_of": [["instance"], ["class attribute"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Inheritance",
+          "keywords": ["inherit", "super", "override"],
+          "key_points": [
+            {
+              "text": "Uses super for cooperative inheritance",
+              "all_of": [["super"], ["inherit"]],
+              "reject_if": []
+            },
+            {
+              "text": "Overrides methods with clear contracts",
+              "all_of": [["override"], ["Liskov"]],
+              "reject_if": []
+            },
+            {
+              "text": "Prefers composition over deep inheritance",
+              "all_of": [["composition"], ["inheritance"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Exceptions",
+      "weight": 3,
+      "subtopics": [
+        {
+          "name": "Handling",
+          "keywords": ["try", "except", "finally"],
+          "key_points": [
+            {
+              "text": "Catches specific exception types only",
+              "all_of": [["specific"], ["except"]],
+              "reject_if": [["bare except"]]
+            },
+            {
+              "text": "Uses finally for cleanup resources",
+              "all_of": [["finally"], ["cleanup"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Raising",
+          "keywords": ["raise", "custom exception"],
+          "key_points": [
+            {
+              "text": "Raises exceptions with helpful messages",
+              "all_of": [["raise"], ["message"]],
+              "reject_if": []
+            },
+            {
+              "text": "Defines custom exception classes when needed",
+              "all_of": [["custom"], ["exception"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Modules and packages",
+      "weight": 3,
+      "subtopics": [
+        {
+          "name": "Imports",
+          "keywords": ["import", "package", "module"],
+          "key_points": [
+            {
+              "text": "Organizes imports following PEP conventions",
+              "all_of": [["import"], ["PEP"]],
+              "reject_if": []
+            },
+            {
+              "text": "Avoids circular import problems",
+              "all_of": [["circular"], ["import"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Virtual environments",
+          "keywords": ["venv", "pip", "requirements"],
+          "key_points": [
+            {
+              "text": "Uses virtual environments per project",
+              "all_of": [["venv"], ["virtual"]],
+              "reject_if": []
+            },
+            {
+              "text": "Pins dependencies in requirements files",
+              "all_of": [["pin"], ["requirements"]],
+              "reject_if": []
+            },
+            {
+              "text": "Separates dev and runtime dependencies",
+              "all_of": [["dev"], ["runtime"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "File I/O",
+      "weight": 4,
+      "subtopics": [
+        {
+          "name": "Reading and writing",
+          "keywords": ["open", "read", "write"],
+          "key_points": [
+            {
+              "text": "Uses context managers for file handles",
+              "all_of": [["with"], ["open"]],
+              "reject_if": []
+            },
+            {
+              "text": "Handles text and binary modes correctly",
+              "all_of": [["binary"], ["encoding"]],
+              "reject_if": []
+            }
+          ]
+        },
+        {
+          "name": "Paths",
+          "keywords": ["pathlib", "os.path"],
+          "key_points": [
+            {
+              "text": "Prefers pathlib over string paths",
+              "all_of": [["pathlib"]],
+              "reject_if": []
+            },
+            {
+              "text": "Builds portable paths across operating systems",
+              "all_of": [["portable"], ["path"]],
+              "reject_if": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

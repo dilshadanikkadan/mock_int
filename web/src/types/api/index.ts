@@ -4,6 +4,7 @@ export type {
   SessionSummary,
   SetupPayload,
 } from './session'
+export type { SkillCatalogEntry } from './skills'
 export type { ModelStatus } from './models'
 export type {
   InterviewReport,

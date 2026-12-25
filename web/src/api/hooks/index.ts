@@ -10,6 +10,7 @@ export {
   type UseApiQueryOptions,
 } from './useApiQuery'
 export { useModelsQuery } from './useModels'
+export { useSkillsQuery } from './useSkills'
 export {
   useCreateSessionMutation,
   useEndInterviewMutation,

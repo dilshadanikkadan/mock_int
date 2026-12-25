@@ -2,6 +2,9 @@ export const queryKeys = {
   models: {
     all: ['models'] as const,
   },
+  skills: {
+    all: ['skills'] as const,
+  },
   sessions: {
     all: ['sessions'] as const,
     lists: () => [...queryKeys.sessions.all, 'list'] as const,

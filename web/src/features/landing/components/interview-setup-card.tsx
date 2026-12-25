@@ -1,13 +1,12 @@
 import type { FormEvent } from 'react'
 import { InterviewMode } from '../interview-mode'
+import { LANDING_COPY } from '../landing.constants'
 import { useLandingForm } from '../hooks/use-landing-form'
 import { InterviewLevelPicker } from './interview-level-picker'
 import { InterviewModeTabs } from './interview-mode-tabs'
-import { JobDescriptionField } from './job-description-field'
-import { SkillInputField } from './skill-input-field'
+import { SkillPickerField } from './skill-picker-field'
 import { StartInterviewButton } from './start-interview-button'
 
-/** Setup card that collects mode, prompt, and difficulty before starting. */
 export function InterviewSetupCard() {
   const form = useLandingForm()
 
@@ -24,7 +23,9 @@ export function InterviewSetupCard() {
       <div className="flex flex-col gap-5">
         <InterviewModeTabs value={form.mode} onChange={form.setMode} />
         <ModeFields form={form} />
-        <InterviewLevelPicker value={form.level} onChange={form.setLevel} />
+        {form.mode === InterviewMode.SkillInterview ? (
+          <InterviewLevelPicker value={form.level} onChange={form.setLevel} />
+        ) : null}
         {form.submitError ? (
           <p className="text-caption text-destructive" role="alert">
             {form.submitError}
@@ -44,26 +45,13 @@ function ModeFields({
 }: {
   form: ReturnType<typeof useLandingForm>
 }) {
-  switch (form.mode) {
-    case InterviewMode.JobDescription:
-      return (
-        <JobDescriptionField
-          value={form.jobDescription}
-          onChange={form.setJobDescription}
-          onApplySample={form.applySample}
-        />
-      )
-    case InterviewMode.SkillBased:
-      return (
-        <SkillInputField
-          value={form.skill}
-          onChange={form.setSkill}
-          onApplySample={form.applySample}
-        />
-      )
-    default: {
-      const exhaustiveMode: never = form.mode
-      throw new Error(`Unsupported interview mode: ${exhaustiveMode}`)
-    }
+  if (form.mode === InterviewMode.JobInterview) {
+    return (
+      <p className="text-body text-muted-foreground">
+        {LANDING_COPY.jobInterviewComingSoon}
+      </p>
+    )
   }
+
+  return <SkillPickerField value={form.skillId} onChange={form.setSkillId} />
 }
